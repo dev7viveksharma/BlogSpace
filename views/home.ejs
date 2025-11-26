@@ -1,0 +1,22 @@
+<div class="author">
+    <h1 class="author__heading"> I am Vivek</h1>
+    <p class="author__body">web developer</p>
+</div>
+<img src="/img/cartoon-woman-wearing-glasses.jpg" alt=" a man looking out side of window " class="home__image" width="981" height="528">
+
+<section class="articles">
+    <h2 class="articles__heading"></h2>
+    <ul class="articles__ul">
+        <% data.forEach(posts =>{%>
+        <li>
+            <a href="/post/<%=posts._id %>">
+                <span class="article__title"><%= posts.title %></span>
+                <span class="article_date"><%= posts.createdAt.toDateString() %></span>
+            </a>
+        </li>
+        <% }) %>
+    </ul>
+    <% if(nextpage !== null){%>
+       <a href="/?page=<%= nextpage %>" class="pagination">&lt; view older posts</a>
+    <%}%>
+</section>

@@ -1,0 +1,16 @@
+<header class="header">
+    <a href="/" class="header__logo"> Mongo Blog</a>
+    <nav class="header__nav">
+        <ul>
+            <li><a href="/" class="<%=IsActiveRoute('/' , currentroute)%>">Home</a></li>
+            <li><a href="/about" class="<%=IsActiveRoute('/about' , currentroute)%>">About</a></li>
+            <li ><a href="/contact" class="<%=IsActiveRoute('/contact' , currentroute)%>">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="header__button">
+        <button class="header__searchbtn" aria-expanded="false">
+           <p>Search</p>
+           <svg xmlns="http://www.w3.org/2000/svg" width="25px" height="25px" viewBox="0 0 24 24" id="Layer_1" data-name="Layer 1"><defs><style>.cls-1{fill:none;stroke:#020202;stroke-miterlimit:10;stroke-width:1.91px;}</style></defs><circle class="cls-1" cx="9.14" cy="9.14" r="7.64"/><line class="cls-1" x1="22.5" y1="22.5" x2="14.39" y2="14.39"/></svg>  
+        </button>
+    </div>
+</header>

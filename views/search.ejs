@@ -1,0 +1,16 @@
+<div class="author">
+    <h1 class="author__heading"> search result</h1>
+</div>
+<section class="articles">
+    <h2 class="articles__heading"></h2>
+    <ul class="articles__ul">
+        <% data.forEach(posts =>{%>
+        <li>
+            <a href="/post/<%=posts._id %>">
+                <span class="article__title"><%= posts.title %></span>
+                <span class="article_date"><%= posts.createdAt.toDateString() %></span>
+            </a>
+        </li>
+        <% }); %>
+    </ul>
+</section>
